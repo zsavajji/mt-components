@@ -1,0 +1,28 @@
+module Savvy
+# Controls from the "Savvy" UX mockup on the Meltemi card (home/meltemi/SavvyQml2).
+# Globals ("savvy.*") are in Savvy.Style's SavvyStyle.
+Button 1.0 Components/Button.qml
+Toggle 1.0 Components/Toggle.qml
+Tick 1.0 Components/Tick.qml
+RadioList 1.0 Components/RadioList.qml
+Rule 1.0 Components/Rule.qml
+Toolbar 1.0 Components/Toolbar.qml
+SearchBar 1.0 Components/SearchBar.qml
+ColorizerComp 1.0 Components/ColorizerComp.qml
+BounceAnimation 1.0 Components/BounceAnimation.qml
+BounceAnimationReverse 1.0 Components/BounceAnimationReverse.qml
+TitleBar 1.0 Applications/Application/components/TitleBar.qml
+Panel 1.0 Applications/Application/components/Panel.qml
+PanelHeading 1.0 Applications/Application/components/PanelHeading.qml
+FilterList 1.0 Applications/Application/components/FilterList.qml
+OptionList 1.0 Applications/Application/components/OptionList.qml
+BottomBar 1.0 Applications/Application/components/BottomBar.qml
+Tab 1.0 Applications/Application/components/Tab.qml
+PageStack 1.0 Stack/PageStack.qml
+Page 1.0 Stack/Page.qml
+PageSlider 1.0 Applications/Application/PageSlider.qml
+SliderPage 1.0 Applications/Application/Page.qml
+SwipeTransition 1.0 Transitions/SwipeTransition.qml
+Bounce 1.0 Transitions/Bounce.qml
+Clock 1.0 Icon/Clock/Clock.qml
+Fonts 1.0 Fonts/Fonts.qml

@@ -1,0 +1,9 @@
+files here are generated using
+
+   lupdate -recursive . -ts i18n/widgetgallery-texts_nb_NO.ts
+
+as ts files generated with
+
+   lupdate qml.pro
+
+doesn't carry a context and marks all translations as obsolete

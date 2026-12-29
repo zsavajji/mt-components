@@ -1,0 +1,2 @@
+module Savvy.Style
+singleton SavvyStyle 1.0 SavvyStyle.qml

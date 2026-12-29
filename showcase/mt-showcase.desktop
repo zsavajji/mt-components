@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Meltemi Components
+Exec=/opt/mt-showcase/showcase/showcase
+Icon=/usr/share/icons/hicolor/80x80/apps/mt-showcase80.png
+X-Window-Icon=
+X-HildonDesk-ShowInToolbar=true
+X-Osso-Type=application/x-executable

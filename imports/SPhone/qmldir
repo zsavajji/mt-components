@@ -1,0 +1,13 @@
+# Dummy file
+STextInput 1.0 STextInput.qml
+STextEdit 1.0 STextEdit.qml
+SBackground 1.0 SBackground.qml
+STitleBar 1.0 STitleBar.qml
+SListHighlight 1.0 SListHighlight.qml
+SBattery 1.0 SBattery.qml
+SSlider 1.0 SSlider.qml
+STextButton 1.0 STextButton.qml
+SRadioRow 1.0 SRadioRow.qml
+SRadioRowButton 1.0 SRadioRowButton.qml
+DateTimeHelper 1.0 DateTimeHelper.qml
+# N9 port: JsonDB (Meltemi's JsonDb over QmlRuntime) and UninstallManager (no file) dropped

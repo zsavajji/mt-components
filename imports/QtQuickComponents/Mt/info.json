@@ -1,0 +1,10 @@
+{
+    "info-version": "1.0",
+    "dict": {
+        "Category": "components",
+        "Identifier": "com.nokia.components",
+        "Runtime": "qml",
+        "DisplayName": "QtQuickComponents.Mt",
+        "Version": "1.0"
+    }
+}

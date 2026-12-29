@@ -1,0 +1,79 @@
+
+ApplicationWindow 1.0 ApplicationWindow.qml
+BackIcon 1.0 BackIcon.qml
+BusyIndicator 1.0 BusyIndicator.qml
+Button 1.0 Button.qml
+ButtonRow 1.0 ButtonRow.qml
+CalendarView 1.0 CalendarView.qml
+CheckBox 1.0 CheckBox.qml
+ColorPicker 1.0 ColorPicker.qml
+ColorPickerPage 1.0 ColorPickerPage.qml
+CommonDialog 1.0 CommonDialog.qml
+ContactPicker 1.0 ContactPicker.qml
+ContextMenu 1.0 ContextMenu.qml
+DatePicker 1.0 DatePicker.qml
+DatePickerPage 1.0 DatePickerPage.qml
+Dialog 1.0 Dialog.qml
+ExclusiveGroup 1.0 ExclusiveGroup.qml
+FilterMenu 1.0 FilterMenu.qml
+Header 1.0 Header.qml
+IconProvider 1.0 IconProvider.qml
+Label 1.0 Label.qml
+ListDelegate 1.0 ListDelegate-deprecated.qml
+ListActionDelegate 1.0 ListActionDelegate-deprecated.qml
+ListIconDelegate 1.0 ListIconDelegate-deprecated.qml
+ListThumbnailDelegate 1.0 ListThumbnailDelegate-deprecated.qml
+ListSectionDelegate 1.0 ListSectionDelegate-deprecated.qml
+ListItem 1.0 ListItem.qml
+ListActionItem 1.0 ListActionItem.qml
+ListIconItem 1.0 ListIconItem.qml
+ListThumbnailItem 1.0 ListThumbnailItem.qml
+ListSectionItem 1.0 ListSectionItem.qml
+Menu 1.0 Menu.qml
+MenuLayout 1.0 MenuLayout.qml
+MenuItem 1.0 MenuItem.qml
+OptionMenu 1.0 OptionMenu.qml
+Page 1.0 Page.qml
+PageStack 1.0 PageStack.qml
+ProgressBar 1.0 ProgressBar.qml
+QueryDialog 1.0 QueryDialog.qml
+RadioButton 1.0 RadioButton.qml
+Screen 1.0 Screen.qml
+ScrollDecorator 1.0 ScrollDecorator.qml
+SelectionDialog 1.0 SelectionDialog.qml
+SharedProperties 1.0 SharedProperties.qml
+Slider 1.0 Slider.qml
+Switch 1.0 Switch.qml
+TabBar 1.0 TabBar.qml
+TabButton 1.0 TabButton_deprecated.qml
+TabButtonRow 1.0 TabButtonRow_deprecated.qml
+TabIcon 1.0 TabIcon.qml
+TabsPage 1.0 TabsPage.qml
+Tab 1.0 Tab.qml
+TextArea 1.0 TextArea.qml
+TextField 1.0 TextField.qml
+TimePicker 1.0 TimePicker.qml
+TimePickerPage 1.0 TimePickerPage.qml
+ToolBar 1.0 ToolBar.qml
+ToolButton 1.0 ToolButton.qml
+ToolButtonRow 1.0 ToolButtonRow.qml
+ToolBarLayout 1.0 ToolBarLayout.qml
+ToolIcon 1.0 ToolIcon.qml
+UnitPicker 1.0 UnitPicker.qml
+UnitPickerPage 1.0 UnitPickerPage.qml
+Tumbler 1.0 Tumbler.qml
+Window 1.0 Window.qml
+ColorizedImage 1.0 shadereffects/ColorizedImage.qml
+
+ViewHeader 1.0 ViewHeader.qml
+
+# Were registered by the C++ plugin (componentsplugin)
+PageStatus 1.0 PageStatus.qml
+DialogStatus 1.0 DialogStatus.qml
+PageOrientation 1.0 PageOrientation.qml
+DateTime 1.0 DateTime.qml
+
+# Used by Mt's own files. Qt 5 only sees a qmldir's types, even from the same directory.
+internal DebugRect DebugRect.qml
+internal PageAnimations PageAnimations.qml
+

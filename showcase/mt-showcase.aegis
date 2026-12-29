@@ -1,0 +1,7 @@
+<aegis>
+  <request>
+    <!-- /dev/fb2 (root:video): zero-copy video frames for the Video page (qt5's docs, step 7) -->
+    <credential name="GRP::video" />
+    <for path="/opt/mt-showcase/showcase/showcase" />
+  </request>
+</aegis>

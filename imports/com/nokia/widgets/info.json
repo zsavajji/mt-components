@@ -1,0 +1,10 @@
+{
+    "info-version": "1.0",
+    "dict": {
+        "Category": "widgets",
+	"Identifier": "com.nokia.widgets",
+        "Runtime": "qml",
+        "DisplayName": "com.nokia.widgets",
+        "Version": "1.0"
+    }
+}

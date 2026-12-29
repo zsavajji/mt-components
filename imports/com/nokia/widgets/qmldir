@@ -1,0 +1,53 @@
+## Generic widgets stuff
+# Components for displaying lists/groups of widgets
+WidgetListView 1.0 WidgetListView.qml
+WidgetGridView 1.0 WidgetGridView.qml
+WidgetPathView 1.0 WidgetPathView.qml
+# Autodetection of widget based on object type
+WidgetFactory 1.0 WidgetFactory.qml
+AutoLineWidget 1.0 AutoLineWidget.qml
+AutoTileWidget 1.0 AutoTileWidget.qml
+## Object-specific widgets
+# Contact object view elements
+ContactLineWidget 1.0 ContactLineWidget.qml
+ContactTileWidget 1.0 ContactTileWidget.qml
+# Conversation objct view elements
+ConversationLineWidget 1.0 ConversationLineWidget.qml
+# Gallery object view elements
+ImageLineWidget 1.0 ImageLineWidget.qml
+ImageTileWidget 1.0 ImageTileWidget.qml
+# Generic object view elements
+GenericLineWidget 1.0 GenericLineWidget.qml
+GenericTileWidget 1.0 GenericTileWidget.qml
+# MailMessage object view elements
+MailMessageLineWidget 1.0 MailMessageLineWidget.qml
+MailMessageTileWidget 1.0 MailMessageTileWidget.qml
+# MultimediaMessage object view elements
+MultimediaMessageLineWidget 1.0 MultimediaMessageLineWidget.qml
+MultimediaMessageTileWidget 1.0 MultimediaMessageTileWidget.qml
+# OrganizerEvent object view elements
+EventLineWidget 1.0 EventLineWidget.qml
+EventTileWidget 1.0 EventTileWidget.qml
+
+# OrganizerTodo object view elements
+OrganizerTodoLineWidget 1.0 OrganizerTodoLineWidget.qml
+OrganizerTodoTileWidget 1.0 OrganizerTodoTileWidget.qml
+# TextMessage object view elements
+TextMessageLineWidget 1.0 TextMessageLineWidget.qml
+TextMessageTileWidget 1.0 TextMessageTileWidget.qml
+# Weburl object view elements
+WeburlLineWidget 1.0 WeburlLineWidget.qml
+WeburlTileWidget 1.0 WeburlTileWidget.qml
+SplitLayout 1.0 splitlayout/SplitLayout.qml
+# N9 port: dropped ConversationTileWidget and OrganizerEvent*Widget (no such files) and a
+# second ImageLine/TileWidget; the Event widgets point at their files. Listed now: the widgets
+# that were only reachable by file name (WidgetFactory).
+ApplicationLineWidget 1.0 ApplicationLineWidget.qml
+ApplicationTileWidget 1.0 ApplicationTileWidget.qml
+JournalLineWidget 1.0 JournalLineWidget.qml
+JournalTileWidget 1.0 JournalTileWidget.qml
+PersonViewLineWidget 1.0 PersonViewLineWidget.qml
+PersonViewTileWidget 1.0 PersonViewTileWidget.qml
+VideoLineWidget 1.0 VideoLineWidget.qml
+VideoTileWidget 1.0 VideoTileWidget.qml
+internal SubItemsColumn SubItemsColumn.qml

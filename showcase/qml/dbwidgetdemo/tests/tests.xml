@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<testdefinition version="0.1">
+<suite name="DB Widget Demo system tests">
+    <set name="DB Widget Demo functional tests" feature="DB Widget Demo">
+        <description></description>
+        <case name="Single View Flow" level="Product" type="Functional">
+            <description></description>
+            <step expected_result="0">
+                qtuitestrunner /usr/share/MT-UI-qt5_core_dbwidgetdemo-tests/sys_widgetsViews.js -platform Minimal singleViewFlow -return-fails >>/usr/share/MT-UI-qt5_core_dbwidgetdemo-tests/dbwidgetdemo-test-results.txt
+            </step>
+        </case>
+        <case name="Grid View Flow" level="Product" type="Functional">
+            <description></description>
+            <step expected_result="0">
+                qtuitestrunner /usr/share/MT-UI-qt5_core_dbwidgetdemo-tests/sys_widgetsViews.js -platform Minimal gridViewFlow -return-fails >>/usr/share/MT-UI-qt5_core_dbwidgetdemo-tests/dbwidgetdemo-test-results.txt
+            </step>
+        </case>
+        <case name="List View Flow" level="Product" type="Functional">
+            <description></description>
+            <step expected_result="0">
+                qtuitestrunner /usr/share/MT-UI-qt5_core_dbwidgetdemo-tests/sys_widgetsViews.js -platform Minimal listViewFlow -return-fails >>/usr/share/MT-UI-qt5_core_dbwidgetdemo-tests/dbwidgetdemo-test-results.txt
+            </step>
+        </case>
+        <case name="Path View Flow" level="Product" type="Functional">
+            <description></description>
+            <step expected_result="0">
+                qtuitestrunner /usr/share/MT-UI-qt5_core_dbwidgetdemo-tests/sys_widgetsViews.js -platform Minimal pathViewFlow -return-fails >>/usr/share/MT-UI-qt5_core_dbwidgetdemo-tests/dbwidgetdemo-test-results.txt
+            </step>
+        </case>
+        <get>
+            <file delete_after="true">/usr/share/MT-UI-qt5_core_dbwidgetdemo-tests/dbwidgetdemo-test-results.txt</file>
+        </get>
+    </set>
+</suite>
+</testdefinition>

@@ -1,0 +1,17 @@
+{
+    "info-version": "1.0",
+    "dict": {
+        "Category": "application",
+        "Runtime": "qml",
+        "DisplayName": "Qt Components",
+        "Subcategory": "utility",
+        "MainQML": "widgetgallery.qml", 
+        "Version": "1.0",
+        "Identifier": "com.nokia.mt.widgetgallery",
+        "Depends": { "com.nokia.components": "1.0" },
+        "Summary": "Widget gallery demonstrating common components",
+        "Author": "Qt",
+        "TranslationPrefix": "widgetgallery-texts_",
+        "Permissions": { "Screen":["DisableStatusBar"] }
+        }
+}

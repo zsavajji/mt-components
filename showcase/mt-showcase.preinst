@@ -1,0 +1,14 @@
+#!/bin/sh
+set -e
+
+if [ "$1" = upgrade ]; then
+    # Close only running copies of the installed launcher before dpkg replaces it.
+    for exe in /proc/[0-9]*/exe; do
+        case "$(readlink "$exe" 2>/dev/null)" in
+            '/opt/mt-showcase/showcase/showcase'|'/opt/mt-showcase/showcase/showcase (deleted)')
+                pid=${exe#/proc/}
+                kill -TERM "${pid%/exe}" 2>/dev/null || :
+                ;;
+        esac
+    done
+fi

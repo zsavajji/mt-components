@@ -1,0 +1,12 @@
+# Cross-build and package outputs
+/build/
+/showcase/build/
+/showcase/showcase
+/deb/
+*.qmlc
+*.jsc
+
+# On-device test artifacts
+/.deployed
+/.deploy-next
+/shots/

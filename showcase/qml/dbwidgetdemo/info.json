@@ -1,0 +1,15 @@
+{
+    "info-version": "1.0",
+    "dict": {
+        "Category": "application",
+        "Runtime": "qml",
+        "DisplayName": "DB Widget Demo",
+        "Subcategory": "utility",
+        "MainQML": "dbwidgetdemo.qml", 
+        "Version": "1.0",
+        "Identifier": "com.nokia.mt.dbwidgetdemo",
+        "Depends": { "com.nokia.widgets": "1.0" },
+	"Summary": "Database Widgets demo",
+	"Author": "Qt" 
+        }
+}

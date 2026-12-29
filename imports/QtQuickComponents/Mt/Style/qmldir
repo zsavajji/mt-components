@@ -1,0 +1,40 @@
+ApplicationWindowStyle 1.0 ApplicationWindowStyle.qml
+BusyIndicatorStyle 1.0 BusyIndicatorStyle.qml
+ButtonStyle 1.0 ButtonStyle.qml
+CheckBoxStyle 1.0 CheckBoxStyle.qml
+CommonDialogStyle 1.0 CommonDialogStyle.qml
+ContextMenuStyle 1.0 ContextMenuStyle.qml
+DialogStyle 1.0 DialogStyle.qml
+FilterMenuItemStyle 1.0 FilterMenuItemStyle.qml
+FilterMenuStyle 1.0 FilterMenuStyle.qml
+LabelStyle 1.0 LabelStyle.qml
+ListItemStyle 1.0 ListItemStyle.qml
+ListSectionItemStyle 1.0 ListSectionItemStyle.qml
+MenuItemStyle 1.0 MenuItemStyle.qml
+MenuStyle 1.0 MenuStyle.qml
+NotificationItemStyle 1.0 NotificationItemStyle.qml	# move to StatusBarAddOns?
+OptionMenuItemStyle 1.0 OptionMenuItemStyle.qml
+OptionMenuStyle 1.0 OptionMenuStyle.qml
+PageStyle 1.0 PageStyle.qml
+ProgressBarStyle 1.0 ProgressBarStyle.qml
+QueryDialogStyle 1.0 QueryDialogStyle.qml
+RadioButtonStyle 1.0 RadioButtonStyle.qml
+ScrollDecoratorStyle 1.0 ScrollDecoratorStyle.qml
+SelectionDialogStyle 1.0 SelectionDialogStyle.qml
+SliderStyle 1.0 SliderStyle.qml
+Style 1.0 Style.qml
+SwitchStyle 1.0 SwitchStyle.qml
+TabBarStyle 1.0 TabBarStyle.qml
+TabButtonStyle 1.0 TabButtonStyle.qml
+UnitPickerStyle 1.0 UnitPickerStyle.qml
+UnitPickerPageStyle 1.0 UnitPickerPageStyle.qml
+TextAreaStyle 1.0 TextAreaStyle.qml
+TextFieldStyle 1.0 TextFieldStyle.qml
+ToolBarStyle 1.0 ToolBarStyle.qml
+ToolButtonStyle 1.0 ToolButtonStyle.qml
+ToolIconStyle 1.0 ToolIconStyle.qml
+
+# N9 port: Qt 5 only sees a qmldir's types, even through a directory import ("Style").
+ContextMenuItemStyle 1.0 ContextMenuItemStyle.qml
+PickerPageStyle 1.0 PickerPageStyle.qml
+TextSelectionPopupStyle 1.0 TextSelectionPopupStyle.qml

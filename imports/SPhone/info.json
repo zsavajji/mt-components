@@ -1,0 +1,10 @@
+{
+    "info-version": "1.0",
+    "dict": {
+        "Category": "SPhone",
+	"Identifier": "com.nokia.sphone.components",
+        "Runtime": "qml",
+        "DisplayName": "com.nokia.sphone.components",
+        "Version": "1.0"
+    }
+}
